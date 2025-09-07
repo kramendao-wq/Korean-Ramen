@@ -1,0 +1,17 @@
+{
+  "short_name": "Food Tracker",
+  "name": "Food Stall Tracker",
+  "description": "A comprehensive sales and expenses tracker designed for food stall owners.",
+  "icons": [
+    {
+      "src": "/public/icons/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f5f9",
+  "theme_color": "#4f46e5"
+}

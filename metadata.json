@@ -1,0 +1,5 @@
+{
+  "name": "Food Stall Tracker",
+  "description": "A comprehensive sales and expenses tracker designed for food stall owners. Easily log transactions, manage expense categories, and visualize your financial health with an intuitive dashboard and pie charts. Built to be fully responsive for a seamless experience on both Android and iOS devices.",
+  "requestFramePermissions": []
+}
